@@ -23,18 +23,20 @@ cursor.execute("SET FOREIGN_KEY_CHECKS = 1")
 
 #Set list of regions, Faker doesn't generate random regions, but we chose these spots
 #(Name, type)
+#Removed unessary stuff
 regions = [
-    ("Northeast Metro", "Urban"),
-    ("Midwest Suburbs", "Suburban"),
-    ("Southern Rural", "Rural"),
-    ("West Coast Urban", "Urban"),
-    ("Appalachian Rural", "Rural"),
+    ("Northeast", "Urban"),
+    ("Midwest", "Suburban"),
+    ("Southern", "Rural"),  
+    ("West Coast", "Urban"),
+    ("Appalachian", "Rural"),
 ]
 
 #Using this to store the region ID values.
 region_ids = []
 
 for name, rtype in regions:
+    #Was random, but extra complexity showed little benefit since it is picking a random region anyway.
     cursor.execute("INSERT INTO regions (region_name, region_type) VALUES (%s, %s)", (name, rtype))
     region_ids.append(cursor.lastrowid) #Saving the new region ID for later use.
 

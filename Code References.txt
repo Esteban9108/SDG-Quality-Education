@@ -1,0 +1,19 @@
+Works Cited
+
+Awan, A. A. (2022, August 10). Creating synthetic data with Python Faker tutorial. DataCamp. [datacamp.com/tutorial/creating-synthetic-data-with-python-faker-tutorial](https://www.datacamp.com/tutorial/creating-synthetic-data-with-python-faker-tutorial)
+
+Charlton, F. (n.d.). Making realistic fake datasets with Alteryx. The Data School. [thedataschool.co.uk/finn-charlton/making-realistic-fake-datasets-with-alteryx](https://www.thedataschool.co.uk/finn-charlton/making-realistic-fake-datasets-with-alteryx/)
+
+Faker. (n.d.). Using the Faker class. Faker documentation. [faker.readthedocs.io/en/master/fakerclass.html](https://faker.readthedocs.io/en/master/fakerclass.html)
+
+Faker. (n.d.). Faker documentation. [faker.readthedocs.io/en/master](https://faker.readthedocs.io/en/master/)
+
+Faker.js. (n.d.). Helpers. [fakerjs.dev/api/helpers](https://fakerjs.dev/api/helpers)
+
+Faker.js. (n.d.). Randomizer. [fakerjs.dev/guide/randomizer.html](https://fakerjs.dev/guide/randomizer.html)
+
+Former Member. (2021, May 26). Generate custom datasets using Python Faker. SAP Community. [community.sap.com/t5/technology-blog-posts-by-sap/generate-custom-datasets-using-python-faker/ba-p/13511383](https://community.sap.com/t5/technology-blog-posts-by-sap/generate-custom-datasets-using-python-faker/ba-p/13511383)
+
+Stack Overflow. (2018). Connecting two tables based on primary keys using Python. [stackoverflow.com/questions/49549912/connecting-two-tables-based-on-primary-keys-using-python](https://stackoverflow.com/questions/49549912/connecting-two-tables-based-on-primary-keys-using-python)
+
+W3Schools. (n.d.). SQL FOREIGN KEY constraint. [w3schools.com/sql/sql_foreignkey.asp](https://www.w3schools.com/sql/sql_foreignkey.asp)
